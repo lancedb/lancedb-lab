@@ -1,0 +1,8 @@
+# LanceDB 101 lab — tested with Python 3.12, lancedb 0.42.1, pylance 15.0.0
+lancedb>=0.42
+pylance>=15.0
+pyarrow>=16
+pandas>=2.0
+jupyterlab>=4.0
+# Optional: lets you type your own questions (downloads a ~90 MB model once)
+sentence-transformers>=3.0
