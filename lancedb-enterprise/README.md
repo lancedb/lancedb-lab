@@ -32,8 +32,6 @@ Then set your connection details. The instructor gives them to you.
 export LANCEDB_URI="db://your-database"
 export LANCEDB_API_KEY="your-api-key"
 export LANCEDB_HOST_OVERRIDE="https://your-endpoint"
-export LAB_USER="your-name"                  # on a shared cluster: your tables get a _your-name suffix
-export LANCEDB_REGION="us-east-1"            # only if the instructor gives another region
 export LANCEDB_SQL_HOST_OVERRIDE="..."       # optional: only for the SQL steps (§6, §7 and §8)
 ```
 
