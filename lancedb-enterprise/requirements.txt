@@ -1,0 +1,7 @@
+# LanceDB Enterprise lab. Install with:
+lancedb==0.42.1
+pylance>=14.0.3
+pyarrow>=16
+pandas>=2.0
+huggingface_hub>=0.24
+jupyterlab>=4.0
