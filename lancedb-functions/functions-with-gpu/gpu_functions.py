@@ -58,7 +58,7 @@ OUTPUT_TYPE = pa.struct([
     pip=["torch==2.6.0", "numpy>=1.26"],
     gpu=True,                       # schedule workers on a GPU pool
     gpu_count=1,                    # GPUs per worker
-    # gpu_class="a10g",             # pin an operator-defined GPU pool; omitted = any GPU
+    #gpu_class="Tesla T4",             # pin an operator-defined GPU pool; omitted = any GPU
     batch_size=1024,                # rows per call: one GPU transfer per batch
     row_timeout_seconds=900,        # per-batch deadline; some GPU builds require one
     input_schema=pa.schema([pa.field("vector", pa.list_(pa.float32(), DIM))]),
