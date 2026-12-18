@@ -1,9 +1,3 @@
-# LanceDB Enterprise Functions lab. Install with:
-#   pip install --extra-index-url https://pypi.fury.io/lancedb/ -r requirements.txt
-# lancedb 0.42.1 is the client this lab was checked against: it has the lancedb.function API,
-# auto-refresh options on add_columns, column_status / wait_fresh and job handles (list_jobs,
-# open_job, cancel). 0.41.0 exports the earlier udf API instead.
-# If your cluster runs another release, install the client your instructor gives you.
 lancedb==0.42.1
 pylance>=14.0.3
 pyarrow>=16
